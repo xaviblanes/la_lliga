@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="transforma.xsl"?>
+
+<equips>
+  <equip>
+    <nom>FC Barcelona</nom>
+    <entrenador>Xavi Hernández</entrenador>
+    <estadi>Spotify Camp Nou</estadi>
+    <capacitat>99354</capacitat>
+    <any_fundacio>1899</any_fundacio>
+  </equip>
+  <equip>
+    <nom>Real Madrid CF</nom>
+    <entrenador>Carlo Ancelotti</entrenador>
+    <estadi>Santiago Bernabéu</estadi>
+    <capacitat>81044</capacitat>
+    <any_fundacio>1902</any_fundacio>
+  </equip>
+  <equip>
+    <nom>Atlètic de Madrid</nom>
+    <entrenador>Diego Simeone</entrenador>
+    <estadi>Cívitas Metropolitano</estadi>
+    <capacitat>68456</capacitat>
+    <any_fundacio>1903</any_fundacio>
+  </equip>
+  <equip>
+    <nom>Sevilla FC</nom>
+    <entrenador>José Luis Mendilibar</entrenador>
+    <estadi>Ramón Sánchez-Pizjuán</estadi>
+    <capacitat>43883</capacitat>
+    <any_fundacio>1890</any_fundacio>
+  </equip>
+  <equip>
+    <nom>València CF</nom>
+    <entrenador>Rubén Baraja</entrenador>
+    <estadi>Mestalla</estadi>
+    <capacitat>49430</capacitat>
+    <any_fundacio>1919</any_fundacio>
+  </equip>
+  <equip>
+    <nom>Real Betis</nom>
+    <entrenador>Manuel Pellegrini</entrenador>
+    <estadi>Benito Villamarín</estadi>
+    <capacitat>60720</capacitat>
+    <any_fundacio>1907</any_fundacio>
+  </equip>
+  <equip>
+    <nom>Vila-real CF</nom>
+    <entrenador>Quique Setién</entrenador>
+    <estadi>Estadi de la Ceràmica</estadi>
+    <capacitat>23500</capacitat>
+    <any_fundacio>1923</any_fundacio>
+  </equip>
+  <equip>
+    <nom>Reial Societat</nom>
+    <entrenador>Imanol Alguacil</entrenador>
+    <estadi>Reale Arena</estadi>
+    <capacitat>39500</capacitat>
+    <any_fundacio>1909</any_fundacio>
+  </equip>
+  <equip>
+    <nom>Athletic Club</nom>
+    <entrenador>Ernesto Valverde</entrenador>
+    <estadi>San Mamés</estadi>
+    <capacitat>53289</capacitat>
+    <any_fundacio>1898</any_fundacio>
+  </equip>
+  <equip>
+    <nom>RCD Espanyol</nom>
+    <entrenador>Luis García Fernández</entrenador>
+    <estadi>RCDE Stadium</estadi>
+    <capacitat>40000</capacitat>
+    <any_fundacio>1900</any_fundacio>
+  </equip>
+</equips>
